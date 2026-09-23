@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "dc0652dc8af29f5ced32b9f2",
+  "owner": "fkugcv",
+  "repo": "page-a44fbbe1a958eece493f3556",
+  "title": "风驰云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a44fbbe1a958eece493f3556",
+      "a": "风驰云",
+      "b": "2027最新官网",
+      "entity": "风驰云",
+      "brand": "风驰云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "30aee19483de7c6de63d11fbb0a94fd18852386af23cb2debb964477c0f0b808",
+      "content": {
+        "primary_entity": "风驰云",
+        "keyword1": "风驰云",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择适配客户端，完成订阅导入即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐，下载客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "今天就用风驰云",
+          "AI_DESCRIPTION": "，风驰云提供多档套餐与节点选择，月付灵活、年付更省，适配手机、电脑与路由器等常见设备，按需选套餐并导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从套餐额度到设备数量，再到订阅周期，三个角度帮风驰云用户快速做出选择。",
+          "AI_FEATURES_TITLE": "风驰云使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB，按日常用量选择更划算。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台、旗舰版 5 台、团队版 20 台设备，按同时在线设备数量匹配。",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，年付约省两个月费用，长期使用优先考虑按年订阅。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "先用三步完成风驰云从选套餐到配置订阅的流程。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "风驰云面向需要稳定网络连接的用户，提供基础版、旗舰版与团队版三档订阅选择，覆盖不同流量与设备规模需求，配合常见客户端和订阅导入方式即可配置使用。",
+          "AI_HERO_SUBTITLE": "选对套餐，连接更省心",
+          "AI_HIGHLIGHT_1": "三档套餐，按需匹配",
+          "AI_HIGHLIGHT_2": "月付年付，灵活切换",
+          "AI_HIGHLIGHT_3": "常见设备客户端支持",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，年付 ¥150；旗舰版 ¥35/月，年付 ¥350；团队版 ¥85/月，年付 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数量和每月流量，在基础版、旗舰版、团队版中确定订阅方案。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与流媒体、游戏加速等权益，确认满足日常使用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，按客户端说明完成节点选择与连接配置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "风驰云套餐速览",
+          "AI_FAQ_ANSWER_1": "基础版适合单人轻度使用，每月 100GB 流量、3 台设备；旗舰版给到 300GB 与 5 台设备，并带 IPLC 专线，适合流媒体和游戏；团队版 1000GB、20 台设备，适合多人共享。",
+          "AI_FAQ_ANSWER_2": "风驰云套餐按同时在线设备数量区分：基础版 3 台、旗舰版 5 台、团队版 20 台。如果家里有多部手机、平板和电脑，建议直接选择设备数匹配的套餐。",
+          "AI_FAQ_ANSWER_3": "可以，三个套餐都提供按年付方案，基础版一年 ¥150，旗舰版一年 ¥350，团队版一年 ¥850，长期使用更划算，可按需选择。",
+          "AI_FAQ_ANSWER_4": "先确认设备系统，再选择对应客户端，如 Windows、macOS、Android、iOS 等，然后在客户端内粘贴风驰云订阅链接完成导入，节点会自动同步。",
+          "AI_FAQ_ANSWER_5": "日常网页浏览选基础版即可；如果常看高清流媒体或玩外服游戏，旗舰版的 IPLC 专线和更大流量更合适；多人团队共享则直接选团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "一个套餐最多支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "套餐可以按年付费吗？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqy58kq2f.org",
+    "host": "xn--9kqy58kq2f.org"
+  },
+  "file_hashes": {
+    "index.html": "b1ff8757b10db9c7ba2bbe8b751a536b405436fb1da8fe1ec5e33c342bd0cc99",
+    "sitemap.xml": "621d5661e1f32925714545a748b1854dc9ce009de086ac7999e64242b5ca8d32",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a7aebf6a787e2ccf1b186c1716e17dfc37d9d85b942d048d471e5e5ab45b8763",
+    "robots.txt": "d7a0e7c45d099a90866f83154e169e506a57fc2f2ccb680e42c15d104d2c16a7",
+    "a48ee920b447171d6614885f5a210134.txt": "57711f4c814a66ed38a420bbe36546659304673f402aeb3c77068ac9bfcdd210"
+  },
+  "revision": "14ed39744c18add4a35b135d5646809f1c13209a86621b6517a7ceea2f953c7e"
+}
